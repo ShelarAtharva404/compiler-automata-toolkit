@@ -9,6 +9,7 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 
+
 app.use("/token", tokenRoutes)
 app.use("/thompson", thompsonRoutes)
 app.use("/regex", regexRoutes)
