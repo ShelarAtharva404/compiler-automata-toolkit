@@ -19,7 +19,7 @@ try{
 setLoading(true)
 
 const res = await axios.post(
-"https://compiler-automata-toolkit.onrender.com",
+"http://localhost:5000/thompson",
 {regex}
 )
 
